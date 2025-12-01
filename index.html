@@ -9,6 +9,7 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
   </head>
   <body>
+    <script src="script.js" id="test" defer></script>
     <div class="topbar">
       <div class="wehelp">
         <h1 data-aos="zoom-in" data-aos-duration="6000">WeHelp 申請-黃良樺</h1>
@@ -152,14 +153,6 @@
       <p data-aos="fade-down">
         我認為人工智慧最主要的影響是生產力的大幅提升，這會造成每個工程師的目標的產出產生影響，就像現代人因為網路的普及性跟方便性，工作量也因此上升。因為code的生成變得大量且快速，這對於整個專案的影響便是，軟體工程師不再是代碼的生產者而是專案的推進者。儘管如此，還是有軟體工程師的存在必要，工程師還是需要會找出bug和debug。除此之外，可能在遙遠的未來，人人都可以是工程師，價值也會因此貶值，因此希望可以盡快進到產業，避免自己跟不上未來的勞動市場
       </p>
-      <!-- <ul class="content3ul3" data-aos="fade-down">
-        <li>
-          同為轉職的身分，轉職成功後可以跟後續對於想要進入科技業的人建議，什麼雷不要踩或是可以推薦一些好用的資源，同時也可以藉由WeHelp社群分享自己的經驗以及看法
-        </li>
-        <li>
-          另一方面科技發展方面，隨著AI需求增加，伺服器以及資安的需求也越來越多，也有想過可以走資安跟伺服器相關的職缺，對產業提供貢獻
-        </li>
-      </ul> -->
       <h2 data-aos="fade-down">專案發想</h2>
       <p data-aos="fade-down">心智圖筆記</p>
       <ul class="content3ul4" data-aos="fade-down">
@@ -169,9 +162,10 @@
       </ul>
     </div>
     <div class="footer"></div>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" id="aos"></script>
+    <script id="aosInit">
       AOS.init();
     </script>
+    <!-- <script src="script.js" id="test"></script> -->
   </body>
 </html>
